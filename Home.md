@@ -10,7 +10,7 @@ This is a full driver implementation. You can find it on the `legacy` branch.
 * No JTAG configuration support
 * No SPI/USART/I2C support
 ### API
-On this [Wiki](https://github.com/bence98/Logsys-LibUSB-Driver/wiki/Legacy-API), or just read the tests' source code and the comments in the headers
+On this [Wiki](https://github.com/bence98/Logsys-LibUSB-Driver/wiki/Legacy:API), or just read the tests' source code and the comments in the headers
 
 ## Simple driver
 This will be a mere wrapper of LibUSB functionality, to be used by LogsysGUI.
