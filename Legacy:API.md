@@ -1,5 +1,6 @@
 # Legacy driver API
 This document summarizes the API of the `legacy` driver
+
 This page is incomplete!
 ## logsys-common.h
 ### TO_WORD
@@ -12,7 +13,9 @@ This struct holds the response of [`logsys_tx_clk_status()`](https://github.com/
 This enumeration represents the over-current detector's mode on the VCC pin
 ### LogsysFunction
 The response of [`logsys_tx_get_active_func()`](https://github.com/bence98/Logsys-LibUSB-Driver/wiki/Legacy-API#logsys_tx_get_active_func).
+
 `JTAG_RW`: JTAG Write & Echo mode: data from the FPGA board's TAP controller is sent back via USB
+
 `JTAG_CHK`: JTAG Write & Compare mode: the computer sends the expected response to the dev cable, and the cable responds whether it matched or not. See [`logsys_jtag_check_error()`](https://github.com/bence98/Logsys-LibUSB-Driver/wiki/Legacy-API#logsys_jtag_check_error)
 
 ## logsys-status.h
@@ -20,9 +23,13 @@ Parsing of individual items in the structs. The method names are self-descriptiv
 
 ## logsys-usb.h
 ### logsys_hotplug_enable()
+
 `evt_type`: the type of event to listen for (connect, disconnect etc.)
+
 `callback`: a function pointer
+
 `hndl`: a handle. Make sure you pass it to `libusb_hotplug_deregister_callback()` on exit!
+
 You will need to call `libusb_handle_events_completed()` in the main thread
 ### logsys_tx_get_status
 ### logsys_tx_clk_status
