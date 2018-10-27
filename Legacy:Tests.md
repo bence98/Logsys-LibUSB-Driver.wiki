@@ -21,7 +21,7 @@ This command gets the power limit, as well as the correction values (the latter 
 Setting the VCC pin
 
 ## `jtag scan`
-Don't
+Performs a JTAG scan and outputs the devices' identifiers
 
 ## `quit`
 Bye
