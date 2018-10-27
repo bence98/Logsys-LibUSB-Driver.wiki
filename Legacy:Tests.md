@@ -1,6 +1,6 @@
 # Legacy driver - `logsys-test` binary
 This app is a command-line interactive interface to test the driver and the device.
-You can issue commands on STDIN and the response will be written to STDERR.
+You can issue commands on STDIN and the response will be written to STDOUT/STDERR.
 ## `status`
 This command reads the device status and outputs in a table-like structure.
 The first 4 cells are the measured voltages on different pins in `###.##` format
